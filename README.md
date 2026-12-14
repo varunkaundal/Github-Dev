@@ -3,7 +3,9 @@
 **Github Development commands**
 
 git status
+
 git switch main
+
 git pull --ff-only
 git status
 git switch -c feature/new-feature-name
